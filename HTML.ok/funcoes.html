@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function  loja(nome, cor, preco, tamanho){
+            this.nome = nome;
+            this. cor = cor;
+            this.preco = preco;
+            this.tamanho = tamanho
+        }
+        let novaLoja = new loja ("Kratos","Preto", "1,00","PP")
+        console.log(novaLoja);
+        class Produto {
+            constructor(nome, preco) {
+                this.nome = nome.toUppercase();
+                this.preco = parseFloat(preco);
+                this.vendido = false;
+            }
+            somaICMS() {
+                this.preco = this.preco *1.21;
+            }
+            
+            vender(){
+                this.vendido = true;
+            }
+        }
+    </script>
+</body>
+</html>

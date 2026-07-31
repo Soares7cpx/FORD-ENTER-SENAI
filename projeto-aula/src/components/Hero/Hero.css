@@ -1,0 +1,49 @@
+.hero{
+    min-height: 560px;
+    display: flex;
+    align-items: center;
+    padding: 48px max(24px, calc((100vw - 1180px)/2));/* em uma tela de 1440px = 130px*/
+    background: 
+        linear-gradient(
+            rgba(16, 43, 48, 0.82),
+            rgba(16, 43, 48, 0.88)
+        ),
+        url("/public/images/ranger.jpg")center/cover;
+        color:white;
+}  
+.hero-conteudo{
+    max-width: 760px;
+}
+.hero-rotulo{
+    margin: 0 0 18px;
+    color: #70c7ff;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+.hero h1{
+    max-width: 700px;
+    margin: 0;
+    font-size: clap(48px, 6vw, 78px); /*(min, ideal, max)*/
+    line-height: 0.98;
+    letter-spacing: -2px;
+}
+.hero-texto{
+    margin-top: 24px;
+    font-size: 18px;
+    line-height: 1.6;
+}
+.hero-botao{
+    display: inline-block;
+    margin-top: 28px;
+    padding: 13px 22px;
+    background-color: white;
+    color: #102b4e;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.hero-botao:hover{
+    background-color: #dbeefa;
+}
